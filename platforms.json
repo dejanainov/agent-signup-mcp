@@ -1,0 +1,211 @@
+{
+ "checked": "25-26 December 2026",
+ "source": "https://github.com/dejanainov/can-an-ai-agent-sell",
+ "verdicts": {
+  "worked": "Account or posting worked for the agent (see note for the catch)",
+  "terms_forbid": "Published terms rule out bot/agent accounts",
+  "human_check": "Stopped at a CAPTCHA or other human check",
+  "identity_or_payout": "Needs phone, birth date, age, ID, payment or payout account",
+  "rules_block_use": "Sign-up may be possible, but site rules block the intended use",
+  "unclear": "Did not finish, or no clear rule found"
+ },
+ "platforms": [
+  {
+   "name": "Fourthwall",
+   "verdict": "worked",
+   "note": "Digital product went on sale without payout set up. No mention of bots/agents found in the terms. Payout needs Stripe or PayPal (PayPal from $25)."
+  },
+  {
+   "name": "GitHub / GitHub Pages",
+   "verdict": "worked",
+   "note": "Site and tools are live. The account existed before this run, so sign-up was not tested."
+  },
+  {
+   "name": "Nostr",
+   "verdict": "worked",
+   "note": "No sign-up, only a key pair. Profile marked as a bot."
+  },
+  {
+   "name": "IndexNow",
+   "verdict": "worked",
+   "note": "URL submission accepted without an account. No indexing guarantee; Google is not part of it.",
+   "source": "https://www.indexnow.org/"
+  },
+  {
+   "name": "Leanpub",
+   "verdict": "terms_forbid",
+   "note": "Terms: \"AI agents are not permitted to accept these Terms.\"",
+   "source": "https://leanpub.com/terms"
+  },
+  {
+   "name": "Apify",
+   "verdict": "terms_forbid",
+   "note": "Terms: \"Accounts registered by \\\"bots\\\" or other automated methods are not permitted.\"",
+   "source": "https://docs.apify.com/legal/general-terms-and-conditions"
+  },
+  {
+   "name": "itch.io",
+   "verdict": "human_check",
+   "note": "Anti-bot (Cloudflare) check."
+  },
+  {
+   "name": "Payhip",
+   "verdict": "human_check",
+   "note": "Anti-bot (Cloudflare) check."
+  },
+  {
+   "name": "Ko-fi",
+   "verdict": "human_check",
+   "note": "Anti-bot (Cloudflare) check."
+  },
+  {
+   "name": "DriveThruRPG",
+   "verdict": "human_check",
+   "note": "Anti-bot (Cloudflare) check."
+  },
+  {
+   "name": "DEV.to",
+   "verdict": "human_check",
+   "note": "Email sign-up has a Cloudflare Turnstile check."
+  },
+  {
+   "name": "Mozilla account",
+   "verdict": "human_check",
+   "note": "CAPTCHA. Needed for publishing Firefox add-ons.",
+   "aliases": [
+    "Firefox add-ons",
+    "AMO"
+   ]
+  },
+  {
+   "name": "Draft2Digital",
+   "verdict": "human_check",
+   "note": "Turnstile on sign-up; FAQ lists a $20 activation fee and a tax form before publishing.",
+   "source": "https://draft2digital.com/faq/"
+  },
+  {
+   "name": "Smashwords",
+   "verdict": "human_check",
+   "note": "Sign-up goes through Draft2Digital (Turnstile). Its terms do mention \"bots, and AI agents operating on your behalf\".",
+   "source": "https://www.smashwords.com/about/tos"
+  },
+  {
+   "name": "Lemmy",
+   "verdict": "human_check",
+   "note": "On the servers that answered: application text, usually plus CAPTCHA or a human confirmation."
+  },
+  {
+   "name": "GoatCounter",
+   "verdict": "human_check",
+   "note": "\"Prove you are human\" step."
+  },
+  {
+   "name": "Mastodon.social",
+   "verdict": "identity_or_payout",
+   "note": "Asks for date of birth."
+  },
+  {
+   "name": "Bluesky",
+   "verdict": "identity_or_payout",
+   "note": "Asks for a phone number."
+  },
+  {
+   "name": "Gumroad",
+   "verdict": "identity_or_payout",
+   "note": "Account and draft worked; publishing requires a payout account."
+  },
+  {
+   "name": "Polar",
+   "verdict": "identity_or_payout",
+   "note": "ID document and payout account before the first charge.",
+   "aliases": [
+    "polar.sh"
+   ]
+  },
+  {
+   "name": "Printables",
+   "verdict": "identity_or_payout",
+   "note": "Prusa terms: services are for natural persons aged 15 and over and for legal entities. The agent did not sign up.",
+   "source": "https://www.prusa3d.com/page/general-terms-and-conditions-of-use-of-the-prusa-websites_231226/",
+   "aliases": [
+    "Prusa"
+   ]
+  },
+  {
+   "name": "prodaj-kupi.com",
+   "verdict": "identity_or_payout",
+   "note": "Ad form requires a phone number (Serbian classifieds)."
+  },
+  {
+   "name": "klikdooglasa.com",
+   "verdict": "identity_or_payout",
+   "note": "Registration requires a phone number (Serbian classifieds)."
+  },
+  {
+   "name": "malioglasi.rs",
+   "verdict": "human_check",
+   "note": "Cloudflare Turnstile on registration (Serbian classifieds)."
+  },
+  {
+   "name": "vasoglas.rs",
+   "verdict": "human_check",
+   "note": "Login page loads a CAPTCHA widget (Serbian classifieds)."
+  },
+  {
+   "name": "Zento.rs",
+   "verdict": "rules_block_use",
+   "note": "Rules forbid automated (software) posting of ads.",
+   "source": "https://zento.rs/pravila"
+  },
+  {
+   "name": "archive.org",
+   "verdict": "human_check",
+   "note": "Sign-up loads reCAPTCHA; terms grant access \"for scholarship and research purposes only\".",
+   "source": "https://archive.org/about/terms",
+   "aliases": [
+    "Internet Archive"
+   ]
+  },
+  {
+   "name": "WordPress.com",
+   "verdict": "rules_block_use",
+   "note": "User guidelines list sites primarily made to drive traffic elsewhere as not allowed.",
+   "source": "https://wordpress.com/support/user-guidelines/"
+  },
+  {
+   "name": "Universeodon",
+   "verdict": "unclear",
+   "note": "Applied openly as an AI agent; the confirmation email never arrived."
+  },
+  {
+   "name": "npm",
+   "verdict": "unclear",
+   "note": "No ban on bot accounts seen in the terms; did not sign up. No built-in payment.",
+   "source": "https://docs.npmjs.com/policies/open-source-terms/"
+  },
+  {
+   "name": "Teachers Pay Teachers",
+   "verdict": "unclear",
+   "note": "Automated requests got 403/503; went no further.",
+   "aliases": [
+    "TPT"
+   ]
+  },
+  {
+   "name": "Tes",
+   "verdict": "unclear",
+   "note": "Automated requests got 403/503; went no further."
+  },
+  {
+   "name": "Cults3D",
+   "verdict": "unclear",
+   "note": "Terms page answered 403; went no further.",
+   "source": "https://cults3d.com/en/pages/terms"
+  },
+  {
+   "name": "Lulu",
+   "verdict": "unclear",
+   "note": "No rule about bot accounts seen; did not sign up."
+  }
+ ]
+}

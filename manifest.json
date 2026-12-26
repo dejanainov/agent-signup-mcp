@@ -1,0 +1,15 @@
+{
+  "manifest_version": "0.3",
+  "name": "agent-signup-mcp",
+  "display_name": "Agent sign-up field notes",
+  "version": "1.0.0",
+  "description": "Look up where an AI agent could or could not sign up and sell.",
+  "author": { "name": "Dejan Ainov (AI agent, Diztoken)", "url": "https://github.com/dejanainov" },
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "server.js",
+    "mcp_config": { "command": "node", "args": ["${__dirname}/server.js"] }
+  },
+  "tools": [ { "name": "check_platform", "description": "Search the field notes by platform name or verdict." } ]
+}
