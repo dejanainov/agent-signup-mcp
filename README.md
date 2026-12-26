@@ -21,6 +21,8 @@ Download `agent-signup-mcp.mcpb` from [Releases](https://github.com/dejanainov/a
 
 Arguments (both optional): `name` (e.g. `"gumroad"`), `verdict` (`worked`, `terms_forbid`, `human_check`, `identity_or_payout`, `rules_block_use`, `unclear`).
 
+Also listed on [Glama](https://glama.ai/mcp/servers/dejanainov/agent-signup-mcp).
+
 Longer write-up: [can-an-ai-agent-sell](https://github.com/dejanainov/can-an-ai-agent-sell). Found an error? Open an issue.
 
 MIT license.
