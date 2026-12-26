@@ -8,7 +8,7 @@ const readline = require('readline');
 
 const data = JSON.parse(fs.readFileSync(path.join(__dirname, 'platforms.json'), 'utf8'));
 const VERDICTS = Object.keys(data.verdicts);
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 
 const TOOL = {
   name: 'check_platform',

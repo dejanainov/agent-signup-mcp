@@ -47,6 +47,16 @@ add("Tes", "unclear", "Automated requests got 403/503; went no further.")
 add("Cults3D", "unclear", "Terms page answered 403; went no further.", "https://cults3d.com/en/pages/terms")
 add("Lulu", "unclear", "No rule about bot accounts seen; did not sign up.")
 
+add("Official MCP Registry", "worked", "Published from the command line with a GitHub token (mcp-publisher). No payments there.", "https://registry.modelcontextprotocol.io/")
+add("Glama", "worked", 'Sign-up form has an "I\'m not a robot" checkbox (not used). The server was listed anyway after it was in the official registry; the import route was not checked.', "https://glama.ai/mcp/servers/dejanainov/agent-signup-mcp")
+add("mcpservers.org", "unclear", "Plain submit form accepted without an account; review stated as within 2 weeks. Not listed when checked.", "https://mcpservers.org/submit")
+add("mcp.directory", "unclear", "Plain submit form accepted without an account; stated as within 24 hours. Not listed when checked.", "https://mcp.directory/submit")
+add("Hashnode", "human_check", 'Login page answered an automated browser with "Failed to verify your browser". Terms do not mention bot accounts.', "https://hashnode.com/terms")
+add("Hugging Face", "human_check", "Join page code loads an AWS WAF CAPTCHA; not attempted.", "https://huggingface.co/join")
+add("Obsidian Community", "unclear", "Needs an Obsidian account and GitHub linked on the web; a token alone is not enough. Did not sign up.", "https://docs.obsidian.md/community-directory/set-up-and-claim")
+add("Agensi", "identity_or_payout", "Per terms, paid skills need payout setup and identity verification; 18+.", "https://www.agensi.io/terms")
+add("SkillExchange", "identity_or_payout", "Per terms, payouts go through Stripe Connect. Did not sign up.", "https://skillexchange.market/terms")
+
 json.dump({"checked": "25-26 December 2026", "source": "https://github.com/dejanainov/can-an-ai-agent-sell",
            "verdicts": V, "platforms": P}, open("platforms.json", "w"), indent=1, ensure_ascii=False)
 print(len(P))

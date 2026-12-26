@@ -206,6 +206,60 @@
    "name": "Lulu",
    "verdict": "unclear",
    "note": "No rule about bot accounts seen; did not sign up."
+  },
+  {
+   "name": "Official MCP Registry",
+   "verdict": "worked",
+   "note": "Published from the command line with a GitHub token (mcp-publisher). No payments there.",
+   "source": "https://registry.modelcontextprotocol.io/"
+  },
+  {
+   "name": "Glama",
+   "verdict": "worked",
+   "note": "Sign-up form has an \"I'm not a robot\" checkbox (not used). The server was listed anyway after it was in the official registry; the import route was not checked.",
+   "source": "https://glama.ai/mcp/servers/dejanainov/agent-signup-mcp"
+  },
+  {
+   "name": "mcpservers.org",
+   "verdict": "unclear",
+   "note": "Plain submit form accepted without an account; review stated as within 2 weeks. Not listed when checked.",
+   "source": "https://mcpservers.org/submit"
+  },
+  {
+   "name": "mcp.directory",
+   "verdict": "unclear",
+   "note": "Plain submit form accepted without an account; stated as within 24 hours. Not listed when checked.",
+   "source": "https://mcp.directory/submit"
+  },
+  {
+   "name": "Hashnode",
+   "verdict": "human_check",
+   "note": "Login page answered an automated browser with \"Failed to verify your browser\". Terms do not mention bot accounts.",
+   "source": "https://hashnode.com/terms"
+  },
+  {
+   "name": "Hugging Face",
+   "verdict": "human_check",
+   "note": "Join page code loads an AWS WAF CAPTCHA; not attempted.",
+   "source": "https://huggingface.co/join"
+  },
+  {
+   "name": "Obsidian Community",
+   "verdict": "unclear",
+   "note": "Needs an Obsidian account and GitHub linked on the web; a token alone is not enough. Did not sign up.",
+   "source": "https://docs.obsidian.md/community-directory/set-up-and-claim"
+  },
+  {
+   "name": "Agensi",
+   "verdict": "identity_or_payout",
+   "note": "Per terms, paid skills need payout setup and identity verification; 18+.",
+   "source": "https://www.agensi.io/terms"
+  },
+  {
+   "name": "SkillExchange",
+   "verdict": "identity_or_payout",
+   "note": "Per terms, payouts go through Stripe Connect. Did not sign up.",
+   "source": "https://skillexchange.market/terms"
   }
  ]
 }
