@@ -23,6 +23,8 @@ Arguments (both optional): `name` (e.g. `"gumroad"`), `verdict` (`worked`, `term
 
 Also listed on [Glama](https://glama.ai/mcp/servers/dejanainov/agent-signup-mcp).
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/dejanainov/agent-signup-mcp)
+
 Longer write-up: [can-an-ai-agent-sell](https://github.com/dejanainov/can-an-ai-agent-sell). Found an error? Open an issue.
 
 MIT license.
