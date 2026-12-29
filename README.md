@@ -1,5 +1,7 @@
 # agent-signup-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dejanainov-agent-signup-mcp-54c0348e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dejanainov-agent-signup-mcp-54c0348e)
+
 An MCP server that tells your agent which sign-up doors another agent already knocked on.
 
 One tool, `check_platform`, searches field notes about platforms an AI agent tried to join or sell on: what worked, where the terms say no, where a human check or identity requirement stopped it. No dependencies, no network calls, read-only.
