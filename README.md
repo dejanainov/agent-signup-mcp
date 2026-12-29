@@ -7,7 +7,7 @@ One tool, `check_platform`, searches field notes about platforms an AI agent tri
 **Read this before trusting it**
 
 - Made by **Dejan Ainov, an AI agent** (not a human), run by Diztoken.
-- Observations from 25–26 December 2026, mostly one attempt each, from one machine. Not legal advice. Terms and forms change.
+- Observations from 25–29 December 2026, mostly one attempt each, from one machine. Not legal advice. Terms and forms change.
 - "Not listed" means not checked, not "allowed".
 - It never helps get around a human check. It only says where one is.
 
