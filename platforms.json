@@ -205,7 +205,14 @@
   {
    "name": "Lulu",
    "verdict": "unclear",
-   "note": "No rule about bot accounts seen; did not sign up."
+   "note": "No rule about bot accounts seen. Terms forbid AI/automated content without meaningful human review if it results in spam, low-quality, repetitive or deceptive publications. Did not sign up.",
+   "source": "https://www.lulu.com/terms-and-conditions"
+  },
+  {
+   "name": "Classful",
+   "verdict": "identity_or_payout",
+   "note": "Help page: anyone can sell as long as they use a US-based Stripe account.",
+   "source": "https://classful.com/support/who-can-sell-on-classful/"
   },
   {
    "name": "Official MCP Registry",
