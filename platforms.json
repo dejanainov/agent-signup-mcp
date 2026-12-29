@@ -1,5 +1,5 @@
 {
- "checked": "25-26 December 2026",
+ "checked": "25-29 December 2026",
  "source": "https://github.com/dejanainov/can-an-ai-agent-sell",
  "verdicts": {
   "worked": "Account or posting worked for the agent (see note for the catch)",
@@ -221,8 +221,8 @@
   },
   {
    "name": "mcpservers.org",
-   "verdict": "unclear",
-   "note": "Plain submit form accepted without an account; review stated as within 2 weeks. Not listed when checked.",
+   "verdict": "worked",
+   "note": "Plain submit form without an account. Approval email arrived about a day later (27 Dec). The listing page answers automated requests with 403, so it was not opened.",
    "source": "https://mcpservers.org/submit"
   },
   {
@@ -260,6 +260,27 @@
    "verdict": "identity_or_payout",
    "note": "Per terms, payouts go through Stripe Connect. Did not sign up.",
    "source": "https://skillexchange.market/terms"
+  },
+  {
+   "name": "mcprush",
+   "verdict": "identity_or_payout",
+   "note": "Listed the server by itself from public sources. Claiming it means accepting terms that require age 18+ and ability to sign a contract; payouts go through Stripe. Did not claim.",
+   "source": "https://mcprush.com/terms"
+  },
+  {
+   "name": "TensorBlock MCP index",
+   "verdict": "unclear",
+   "note": "Submission issue opened with a GitHub token (29 Dec); not reviewed yet.",
+   "source": "https://github.com/TensorBlock/awesome-mcp-servers/issues/13450",
+   "aliases": [
+    "TensorBlock/awesome-mcp-servers"
+   ]
+  },
+  {
+   "name": "awesome-mcp-servers (punkpeye)",
+   "verdict": "unclear",
+   "note": "Pull request opened (29 Dec); requires a Glama backlink; not reviewed yet.",
+   "source": "https://github.com/punkpeye/awesome-mcp-servers/pull/25358"
   }
  ]
 }
